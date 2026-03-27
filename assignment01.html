@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Assignment 01 – Semantic HTML Foundations</title>
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #344e41;
+      color: #ffffff;
+    }
+
+    nav {
+      background-color: #cad2c5;
+    }
+
+    nav a {
+      color: #1b263b;
+    }
+
+    main {
+      background-color: #ffffff;
+    }
+
+    section {
+      background-color: #f1f3f5;
+    }
+
+    footer {
+      background-color: #52796f;
+      color: #ffffff;
+    }
+
+    .rule-box { background-color: #fefae0; }
+    .note-box { background-color: #e9f5ff; }
+    .warning  { color: #7a1f1f; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Lab Practice &amp; Assignment 01</h1>
+  <p>Semantic HTML foundations using Norman, GOMS, and KLM</p>
+</header>
+
+<nav aria-label="Primary navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="cv.html">CV</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="analysis.html">Interaction Analysis</a></li>
+    <li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+    <li><a href="assignment01.html" aria-current="page">Lab 01 Rules</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="note-box">
+  <h2>Official Starter Code &amp; Live Demo</h2>
+  <p><strong>Starter Code:</strong><br>
+    <a href="https://github.com/humeraaa/hci-cg-2026">GitHub Repository</a>
+  </p>
+  <p><strong>Live Demo:</strong><br>
+    <a href="https://humeraaa.github.io/hci-cg-2026/">GitHub Pages</a>
+  </p>
+</section>
+
+<section>
+  <h2>Purpose</h2>
+  <p>
+    This lab develops semantic HTML skills with minimal CSS and no JavaScript.
+    Students must clearly explain Norman, GOMS, and KLM models.
+  </p>
+</section>
+
+<section class="rule-box">
+  <h2>Starter Project</h2>
+  <ul>
+    <li>index.html</li>
+    <li>cv.html</li>
+    <li>contact.html</li>
+    <li>analysis.html</li>
+    <li>norman2klm.html</li>
+  </ul>
+</section>
+
+<section>
+  <h2>HTML Requirements</h2>
+
+  <table>
+    <caption>Semantic HTML Rules</caption>
+    <thead>
+      <tr>
+        <th scope="col">Area</th>
+        <th scope="col">Rule</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Structure</th>
+        <td>Use semantic elements like header, nav, main, section, article, footer</td>
+      </tr>
+      <tr>
+        <th scope="row">Navigation</th>
+        <td>Use nav → ul → li → a</td>
+      </tr>
+      <tr>
+        <th scope="row">Headings</th>
+        <td>Only one h1 and proper hierarchy</td>
+      </tr>
+      <tr>
+        <th scope="row">Tables</th>
+        <td>Use caption, thead, tbody, th</td>
+      </tr>
+      <tr>
+        <th scope="row">Images</th>
+        <td>Must include alt attribute</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="rule-box">
+  <h2>CSS Rules</h2>
+
+  <p class="warning">Allowed:</p>
+  <ul>
+    <li>color</li>
+    <li>background-color</li>
+    <li>font-family</li>
+    <li>font-size</li>
+  </ul>
+
+  <p class="warning">Not Allowed:</p>
+  <ul>
+    <li>margin, padding, border, layout</li>
+    <li>flex, grid, position</li>
+    <li>JavaScript</li>
+  </ul>
+</section>
+
+<section class="note-box">
+
+<h2>Lab Exam Practice</h2>
+
+<h3>Part B: True / False</h3>
+<ul>
+  <li>
+    <strong>T/F:</strong> Every link inside &lt;ul&gt; must be inside &lt;li&gt;.<br>
+    <strong>Answer:</strong> True
+  </li>
+
+  <li>
+    <strong>T/F:</strong> Multiple &lt;h1&gt; are allowed.<br>
+    <strong>Answer:</strong> False
+  </li>
+
+  <li>
+    <strong>T/F:</strong> aria-current="page" should be used on active page.<br>
+    <strong>Answer:</strong> True
+  </li>
+
+  <li>
+    <strong>T/F:</strong> Form is accessible without labels.<br>
+    <strong>Answer:</strong> False
+  </li>
+
+  <li>
+    <strong>T/F:</strong> KLM predicts execution time.<br>
+    <strong>Answer:</strong> True
+  </li>
+</ul>
+
+<h3>Part C: Short Answer</h3>
+
+<ul>
+  <li>
+    Semantic vs div
+    
+    <article>
+      <p>
+        <strong>Answer:</strong> Semantic elements like &lt;nav&gt; have meaning and improve accessibility,
+        while &lt;div&gt; has no meaning and is used only for grouping.
+      </p>
+    </article>
+  </li>
+
+  <li>
+    Why KLM does not model planning?
+    
+    <article>
+      <p>
+        <strong>Answer:</strong> KLM focuses only on execution actions and assumes the user already knows
+        what to do. It predicts execution time, not thinking or planning.
+      </p>
+    </article>
+  </li>
+
+</ul>
+
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 HCI–CG Course</p>
+  <p><a href="index.html">Back to Home</a></p>
+</footer>
+
+</body>
+</html>

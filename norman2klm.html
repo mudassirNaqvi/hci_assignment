@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Norman vs. GOMS vs. KLM – Cognitive Models</title>
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #344e41;
+      color: #ffffff;
+    }
+
+    nav {
+      background-color: #cad2c5;
+    }
+
+    nav a {
+      color: #1b263b;
+    }
+
+    main {
+      background-color: #ffffff;
+    }
+
+    section {
+      background-color: #f1f3f5;
+    }
+
+    footer {
+      background-color: #52796f;
+      color: #ffffff;
+    }
+
+    /* Allowed styling only */
+    .row-norman { background-color: #fefae0; }
+    .row-goms   { background-color: #e9f5ff; }
+    .row-klm    { background-color: #e9f7ef; }
+
+    .key-takeaway {
+      background-color: #fefae0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Norman vs. GOMS vs. KLM</h1>
+    <p>Model-based evaluation and cognitive models</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="analysis.html">Interaction Analysis</a></li>
+      <li><a href="norman2klm.html" aria-current="page">Norman–GOMS–KLM</a></li>
+      <li><a href="assignment01.html">Lab 01 Rules</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>Model Comparison</h2>
+
+      <table>
+        <caption>
+          What each model explains and predicts
+        </caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Model</th>
+            <th scope="col">Category</th>
+            <th scope="col">Explains</th>
+            <th scope="col">Predicts</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr class="row-norman">
+            <th scope="row">Norman</th>
+            <td>Cognitive</td>
+            <td>Understanding, feedback, errors</td>
+            <td>None</td>
+          </tr>
+
+          <tr class="row-goms">
+            <th scope="row">GOMS</th>
+            <td>Analytical</td>
+            <td>Task structure</td>
+            <td>Efficiency</td>
+          </tr>
+
+          <tr class="row-klm">
+            <th scope="row">KLM</th>
+            <td>Quantitative</td>
+            <td>Physical actions</td>
+            <td>Execution time</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>KLM Operators</h2>
+
+      <table>
+        <caption>KLM primitive operators</caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Operator</th>
+            <th scope="col">Meaning</th>
+            <th scope="col">Example</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row">K</th>
+            <td>Keystroke</td>
+            <td>Typing a key</td>
+          </tr>
+
+          <tr>
+            <th scope="row">P</th>
+            <td>Pointing</td>
+            <td>Move cursor to icon</td>
+          </tr>
+
+          <tr>
+            <th scope="row">H</th>
+            <td>Homing</td>
+            <td>Keyboard to mouse</td>
+          </tr>
+
+          <tr>
+            <th scope="row">M</th>
+            <td>Mental preparation</td>
+            <td>Thinking before action</td>
+          </tr>
+
+          <tr>
+            <th scope="row">R</th>
+            <td>System response</td>
+            <td>Loading time</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Key Takeaways</h2>
+
+      <blockquote class="key-takeaway">
+        <p>
+          KLM predicts execution time using primitive operators and assumes expert users.
+        </p>
+      </blockquote>
+
+      <blockquote class="key-takeaway">
+        <p>
+          Norman focuses on cognition, while GOMS and KLM focus on execution.
+        </p>
+      </blockquote>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HCI–CG Course</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+
+</body>
+</html>

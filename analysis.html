@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interaction Analysis – Norman vs. GOMS</title>
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+      color: #2d2d2d;
+    }
+
+    header {
+      background-color: #344e41;
+      color: #ffffff;
+    }
+
+    nav {
+      background-color: #cad2c5;
+    }
+
+    nav a {
+      color: #1b263b;
+    }
+
+    main {
+      background-color: #ffffff;
+    }
+
+    section {
+      background-color: #f1f3f5;
+    }
+
+    footer {
+      background-color: #52796f;
+      color: #ffffff;
+    }
+
+    /* Allowed: background-color only */
+    .norman-goms-match {
+      background-color: #e9f5db;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Interaction Analysis</h1>
+    <p>Norman (1988) vs. GOMS (1983): Wi-Fi Toggle Example</p>
+  </header>
+
+  <nav aria-label="Primary navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="analysis.html" aria-current="page">Interaction Analysis</a></li>
+      <li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+      <li><a href="assignment01.html">Lab 01 Rules</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section>
+      <h2>Norman vs. GOMS Comparison Table</h2>
+
+      <table>
+        <caption>
+          Comparison of Norman’s stages and GOMS concepts using the Wi-Fi toggle example
+        </caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Norman’s Stage</th>
+            <th scope="col">Real-World Example</th>
+            <th scope="col">GOMS Interpretation &amp; Rationale</th>
+            <th scope="col">Alignment Analysis</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr class="norman-goms-match">
+            <th scope="row">
+              Goal ↔ GOAL (User intention)
+            </th>
+            <td>
+              “I need Wi-Fi ON to access the internet.”
+            </td>
+            <td>
+              Goal: Enable Wi-Fi.<br>
+              Top-level objective in GOMS.
+            </td>
+            <td>
+              Perfect match between models.
+            </td>
+          </tr>
+
+          <tr class="norman-goms-match">
+            <th scope="row">
+              Plan ↔ METHOD &amp; Selection Rules
+            </th>
+            <td>
+              User decides to use quick toggle instead of settings.
+            </td>
+            <td>
+              Method: Swipe → Open panel → Tap Wi-Fi.<br>
+              Selection rule: choose fastest method.
+            </td>
+            <td>
+              Conceptual match between planning and method selection.
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">Specify</th>
+            <td>
+              User locates the Wi-Fi icon visually.
+            </td>
+            <td>
+              Not explicitly modeled in GOMS.
+            </td>
+            <td>
+              Cognitive step ignored in GOMS.
+            </td>
+          </tr>
+
+          <tr class="norman-goms-match">
+            <th scope="row">Execute ↔ OPERATOR</th>
+            <td>
+              User taps the Wi-Fi toggle.
+            </td>
+            <td>
+              Operator: Tap (KLM includes K, P, M).
+            </td>
+            <td>
+              Direct match between physical action and operator.
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">Perceive / Interpret / Evaluate</th>
+            <td>
+              User sees color change and confirms Wi-Fi is ON.
+            </td>
+            <td>
+              Not modeled in GOMS.
+            </td>
+            <td>
+              Major difference: feedback is missing in GOMS.
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+
+    </section>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Norman’s model explains user cognition and feedback,
+        while GOMS focuses on structured task execution and efficiency.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HCI–CG Course</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+
+</body>
+</html>
